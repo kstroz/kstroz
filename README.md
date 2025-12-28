@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hello there 👋
 
-<!--
-**kstroz/kstroz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Kamil, a developer based in Katowice, Poland.
+I specialize in building modern web and mobile applications, with a strong focus on performance, scalability, and code quality. I have experience working on **med-tech / health-tech** projects, delivering solutions for environments with high quality and reliability requirements.
 
-Here are some ideas to get you started:
+⚡ **Core technologies**
+- ⚛️ React
+- 📱 React Native
+- 🟦 TypeScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✨ **Additional experience**
+- 🐍 Python
+- 🌿 Django
+- 🟠 Swift
+
+🌱 **I’m currently learning**
+- 🟢 Node.js
+- 🚂 Express
+- ⌨️ Vim
+
+Examples of my work and more details about my experience can be found on my [LinkedIn profile](https://www.linkedin.com/in/kstroz/).  
+Feel free to reach out via direct message if you have any questions!
+
+### Fun facts
+- 🎨 I try to learn Blender in my spare time
+- 🍡 In my spare time, I help my fiancée at various anime conventions as a helper
+- 🐹 I have a hamster named **Kromka**
